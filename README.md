@@ -55,6 +55,10 @@ This project focuses on demonstration the use of an API to automate the upload, 
 | Prometheus | http://localhost:9090 | Collecting metrics and making them accessable | 
 | Grafana | http://localhost:3000 | monitoring dashboards, use username/password "admin"| 
 
+## Grafana Dashboard
+![Grafana Dashboard](docs/GrafanaDashboardScreenshot.png)
+
+
 ## Invoice API Endpoints
 | Method | Endpoint | Description | Return Value |
 |-------------|-------------|-------------|-------------|
