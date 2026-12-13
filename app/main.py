@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException, UploadFile, File
 from contextlib import asynccontextmanager
+from prometheus_fastapi_instrumentator import Instrumentator
 import pymupdf
 
 from app.processor import (extract_invoice_data, extract_text_from_pdf)
@@ -20,6 +21,8 @@ app = FastAPI(
     description="Automated invoice-pdf data extraction and processing",
     version="1.0.0"
 )
+
+Instrumentator().instrument(app).expose(app)
 
 
 @app.get("/")
