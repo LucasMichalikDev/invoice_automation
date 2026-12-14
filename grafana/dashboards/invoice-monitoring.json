@@ -339,7 +339,7 @@
       "hideTimepicker": false,
       "fiscalYearStartMonth": 0
     },
-    "title": "Total HTTP Request Rate",
+    "title": "Monitoring Dashboard",
     "variables": [],
     "preferences": {
       "layout": {
